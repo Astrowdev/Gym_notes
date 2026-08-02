@@ -1,0 +1,153 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        try {
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        "colors": {
+                            "surface": "#131313",
+                            "surface-bright": "#1C1B1B",
+                            "accent": "#2E5BFF",
+                            "text-primary": "#FFFFFF",
+                            "text-secondary": "#A1A1AA",
+                            "outline-variant": "rgba(161, 161, 170, 0.2)",
+                            "background": "#131313"
+                        },
+                        "borderRadius": {
+                            "DEFAULT": "8px",
+                            "lg": "8px",
+                            "xl": "8px",
+                            "full": "9999px"
+                        },
+                        "spacing": {
+                            "xs": "8px",
+                            "sm": "16px",
+                            "md": "24px",
+                            "lg": "24px",
+                            "xl": "48px",
+                            "base": "8px",
+                            "container-padding": "16px"
+                        },
+                        "fontFamily": {
+                            "sans": ["Hanken Grotesk", "sans-serif"],
+                            "mono": ["JetBrains Mono", "monospace"]
+                        },
+                        "fontSize": {
+                            "label-sm": ["10px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                            "label-caps": ["11px", {"lineHeight": "16px", "letterSpacing": "0.2em", "fontWeight": "500"}],
+                            "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                            "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                            "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                            "headline-lg": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+                        }
+                    },
+                },
+            }
+        } catch (_e) {}
+    </script>
+</head>
+<body class="font-sans bg-surface text-text-primary min-h-screen selection:bg-accent selection:text-white">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant flex items-center px-container-padding h-16 w-full">
+<h1 class="font-mono text-label-caps text-text-secondary uppercase">DRAFTS</h1>
+</header>
+<main class="max-w-3xl mx-auto px-container-padding py-md flex flex-col gap-md">
+<!-- Primary CTA: Create Routine -->
+<button class="w-full flex items-center justify-center gap-xs px-md py-sm rounded-lg bg-accent text-white font-bold text-headline-md active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined">add_circle</span>
+<span>Create Routine</span>
+</button>
+<!-- Quick Start Card -->
+<button class="w-full flex items-center justify-between p-sm rounded-lg border border-outline-variant bg-surface-bright hover:bg-zinc-800 transition-colors active:scale-[0.98] text-left">
+<div class="flex flex-col">
+<span class="font-mono text-label-sm text-text-secondary uppercase mb-xs">Quick Action</span>
+<span class="text-headline-md font-bold text-text-primary">Start Blank Session</span>
+</div>
+<span class="material-symbols-outlined text-accent">bolt</span>
+</button>
+<!-- Workout Library Section -->
+<section class="flex flex-col gap-sm">
+<div class="flex items-center justify-between px-xs mb-xs">
+<h3 class="font-mono text-label-caps text-text-secondary uppercase">Your Library</h3>
+<span class="font-mono text-label-sm text-text-secondary">6 Routines</span>
+</div>
+<div class="flex flex-col gap-sm">
+<!-- Routine Card 1 -->
+<article class="group cursor-pointer border border-outline-variant bg-surface-bright p-sm rounded-lg transition-all active:bg-zinc-800">
+<div class="flex justify-between items-baseline mb-sm">
+<div class="flex items-baseline gap-xs">
+<h2 class="text-headline-md font-bold text-text-primary group-hover:text-accent transition-colors">Push Day</h2>
+<span class="font-mono text-body-sm text-text-secondary">8 Exercises</span>
+</div>
+<span class="material-symbols-outlined text-[20px] text-text-secondary group-hover:text-accent">trending_up</span>
+</div>
+<div class="flex flex-col gap-xs pt-sm border-t border-outline-variant">
+<div class="flex justify-between items-center">
+<span class="font-mono text-label-sm text-text-secondary uppercase">Focus Area</span>
+<span class="font-mono text-body-sm text-accent">Chest + Triceps</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-mono text-label-sm text-text-secondary uppercase">Last Done</span>
+<span class="font-mono text-body-sm text-text-primary">2 days ago</span>
+</div>
+</div>
+</article>
+<!-- Routine Card 2 -->
+<article class="group cursor-pointer border border-outline-variant bg-surface-bright p-sm rounded-lg transition-all active:bg-zinc-800">
+<div class="flex justify-between items-baseline mb-sm">
+<div class="flex items-baseline gap-xs">
+<h2 class="text-headline-md font-bold text-text-primary group-hover:text-accent transition-colors">Legs + Core</h2>
+<span class="font-mono text-body-sm text-text-secondary">12 items</span>
+</div>
+</div>
+<div class="flex justify-between items-center pt-sm border-t border-outline-variant">
+<span class="font-mono text-label-sm text-accent uppercase">Quads • Glutes • Abs</span>
+<span class="font-mono text-label-sm text-text-secondary uppercase">5 days ago</span>
+</div>
+</article>
+<!-- Routine Card 3 -->
+<article class="group cursor-pointer border border-outline-variant bg-surface-bright p-sm rounded-lg transition-all active:bg-zinc-800">
+<div class="flex justify-between items-baseline mb-sm">
+<div class="flex items-baseline gap-xs">
+<h2 class="text-headline-md font-bold text-text-primary group-hover:text-accent transition-colors">Pull B</h2>
+<span class="font-mono text-body-sm text-text-secondary">9 items</span>
+</div>
+</div>
+<div class="flex justify-between items-center pt-sm border-t border-outline-variant">
+<span class="font-mono text-label-sm text-text-secondary uppercase">Back • Biceps</span>
+<span class="font-mono text-label-sm text-accent uppercase">Yesterday</span>
+</div>
+</article>
+</div>
+</section>
+<!-- Archive End Marker -->
+<div class="mt-md mb-24 text-center">
+<span class="font-mono text-label-sm text-text-secondary/40 tracking-[0.3em] uppercase">Library End // 2026</span>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 px-container-padding bg-surface border-t border-outline-variant">
+<a class="flex flex-col items-center justify-center text-text-secondary hover:text-accent transition-colors" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-mono text-label-sm mt-1">INDEX</span>
+</a>
+<a class="flex flex-col items-center justify-center text-accent" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">sticky_note_2</span>
+<span class="font-mono text-label-sm mt-1 font-bold">DRAFTS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-text-secondary hover:text-accent transition-colors" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="font-mono text-label-sm mt-1">PLAN</span>
+</a>
+<a class="flex flex-col items-center justify-center text-text-secondary hover:text-accent transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-mono text-label-sm mt-1">SETTINGS</span>
+</a>
+</nav>
+</body></html>

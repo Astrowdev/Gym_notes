@@ -1,0 +1,188 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "background": "#131313",
+                        "surface": "#131313",
+                        "surface-bright": "#1C1B1B",
+                        "accent": "#2E5BFF",
+                        "text-primary": "#FFFFFF",
+                        "text-secondary": "#A1A1AA",
+                        "outline": "#2A2A2A"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "8px",
+                        "lg": "8px",
+                        "xl": "8px",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "xs": "8px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "container-padding": "16px"
+                    },
+                    fontFamily: {
+                        "sans": ["Hanken Grotesk", "sans-serif"],
+                        "mono-data": ["JetBrains Mono", "monospace"]
+                    },
+                    fontSize: {
+                        "headline-lg": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "label-caps": ["11px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "label-small": ["10px", {"lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-sans bg-background text-text-primary selection:bg-accent/30">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-background/90 backdrop-blur-md border-b border-outline flex items-center px-container-padding py-md w-full h-16">
+<h1 class="font-mono-data text-label-caps text-text-secondary uppercase">TRAINING JOURNAL</h1>
+</header>
+<main class="max-w-3xl mx-auto px-container-padding py-lg">
+<!-- Dashboard Summary Stats -->
+<div class="grid grid-cols-2 gap-md mb-lg">
+<!-- Left Column: Stacked Small Cards -->
+<div class="flex flex-col gap-md">
+<!-- Current Streak Card -->
+<div class="bg-surface-bright border border-outline p-md flex flex-col rounded">
+<span class="font-mono-data text-label-small text-text-secondary mb-xs uppercase">Current Streak</span>
+<div class="flex items-center gap-xs text-accent">
+<span class="material-symbols-outlined text-headline-md">local_fire_department</span>
+<span class="font-mono-data text-headline-md font-bold">5</span>
+</div>
+</div>
+<!-- Next Workout Card -->
+<div class="bg-surface-bright border border-outline p-md flex flex-col rounded">
+<span class="font-mono-data text-label-small text-text-secondary mb-xs uppercase">Next Workout</span>
+<span class="text-body-lg font-bold text-text-primary">Heavy Pull Day</span>
+<span class="font-mono-data text-label-small text-accent uppercase mt-1 font-bold">Today</span>
+</div>
+</div>
+<!-- Right Column: Weekly Volume Card -->
+<div class="bg-surface-bright border border-outline p-md flex flex-col justify-between rounded">
+<div>
+<span class="font-mono-data text-label-small text-text-secondary mb-xs uppercase">Weekly Volume</span>
+<div class="font-mono-data text-headline-lg text-accent font-bold">22.4k</div>
+</div>
+<div class="flex items-end gap-[2px] h-12 mt-md">
+<div class="w-full bg-outline rounded-t-sm h-[40%]"></div>
+<div class="w-full bg-outline rounded-t-sm h-[60%]"></div>
+<div class="w-full bg-outline rounded-t-sm h-[30%]"></div>
+<div class="w-full bg-outline rounded-t-sm h-[85%]"></div>
+<div class="w-full bg-outline rounded-t-sm h-[50%]"></div>
+<div class="w-full bg-outline rounded-t-sm h-[70%]"></div>
+<div class="w-full bg-accent rounded-t-sm h-full"></div>
+</div>
+</div>
+</div>
+<!-- Notebook Feed -->
+<div class="space-y-md">
+<!-- Entry 1 -->
+<article class="group cursor-pointer border border-outline bg-surface-bright p-md rounded transition-all duration-200 hover:border-accent/50">
+<div class="flex justify-between items-start mb-xs">
+<h2 class="text-body-lg font-bold text-text-primary group-hover:text-accent transition-colors">Heavy Push Day</h2>
+<time class="font-mono-data text-label-small text-text-secondary">July 18, 2026</time>
+</div>
+<p class="text-text-secondary line-clamp-2 text-body-sm mb-md leading-relaxed">
+                    Bench Press 100kg x 5, 5, 4... Overhead Press 60kg x 8... Lateral Raises 12kg x 15, 15, 15. Feeling strong on the compounds, slightly fatigued.
+                </p>
+<div class="flex gap-xs">
+<span class="font-mono-data text-label-small bg-outline px-xs py-1 text-text-primary uppercase rounded">Strength</span>
+<span class="font-mono-data text-label-small bg-outline px-xs py-1 text-text-primary uppercase rounded">Chest</span>
+</div>
+</article>
+<!-- Entry 2 -->
+<article class="group cursor-pointer border border-outline bg-surface-bright p-md rounded transition-all duration-200 hover:border-accent/50">
+<div class="flex justify-between items-start mb-xs">
+<h2 class="text-body-lg font-bold text-text-primary group-hover:text-accent transition-colors">Legs + Core</h2>
+<time class="font-mono-data text-label-small text-text-secondary">July 16, 2026</time>
+</div>
+<p class="text-text-secondary line-clamp-2 text-body-sm mb-md leading-relaxed">
+                    Back Squat 140kg x 3, 3, 3, 3, 3... Bulgarian Split Squats 24kg x 10... Hanging Leg Raises 4x12. Lower back felt tight.
+                </p>
+<div class="flex gap-xs">
+<span class="font-mono-data text-label-small bg-outline px-xs py-1 text-text-primary uppercase rounded">Volume</span>
+<span class="font-mono-data text-label-small bg-outline px-xs py-1 text-text-primary uppercase rounded">Lower Body</span>
+</div>
+</article>
+<!-- Entry 3 -->
+<article class="group cursor-pointer border border-outline bg-surface-bright p-md rounded transition-all duration-200 hover:border-accent/50">
+<div class="flex justify-between items-start mb-xs">
+<h2 class="text-body-lg font-bold text-text-primary group-hover:text-accent transition-colors">Active Recovery: Mobility</h2>
+<time class="font-mono-data text-label-small text-text-secondary">July 15, 2026</time>
+</div>
+<p class="text-text-secondary line-clamp-2 text-body-sm mb-md leading-relaxed">
+                    30 min dynamic stretching focus on hips and thoracic spine. Foam rolling quads and lats. Ready for tomorrow.
+                </p>
+<div class="flex gap-xs">
+<span class="font-mono-data text-label-small bg-outline px-xs py-1 text-text-primary uppercase rounded">Recovery</span>
+</div>
+</article>
+<!-- Entry 4 -->
+<article class="group cursor-pointer border border-outline bg-surface-bright p-md rounded transition-all duration-200 hover:border-accent/50">
+<div class="flex justify-between items-start mb-xs">
+<h2 class="text-body-lg font-bold text-text-primary group-hover:text-accent transition-colors">Deadlift PR Attempt</h2>
+<time class="font-mono-data text-label-small text-text-secondary">July 13, 2026</time>
+</div>
+<p class="text-text-secondary line-clamp-2 text-body-sm mb-md leading-relaxed">
+                    Conventional Deadlift 180kg x 1 (PR)... Barbell Rows 80kg x 10, 10, 8... Weighted Pullups +20kg x 5. High spirits.
+                </p>
+<div class="flex gap-xs">
+<span class="font-mono-data text-label-small bg-outline px-xs py-1 text-text-primary uppercase rounded">Max Effort</span>
+<span class="font-mono-data text-label-small bg-outline px-xs py-1 text-text-primary uppercase rounded">Posterior Chain</span>
+</div>
+</article>
+</div>
+<!-- Subtle "End of Journal" indicator -->
+<div class="mt-xl mb-24 text-center">
+<span class="font-mono-data text-label-small text-text-secondary opacity-30 tracking-[0.3em] uppercase">Archive End // 2026</span>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 px-md bg-background border-t border-outline">
+<a class="flex flex-col items-center justify-center text-accent group" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="font-mono-data text-label-small mt-1 font-bold">INDEX</span>
+</a>
+<a class="flex flex-col items-center justify-center text-text-secondary hover:text-accent group transition-colors" href="#">
+<span class="material-symbols-outlined">sticky_note_2</span>
+<span class="font-mono-data text-label-small mt-1">DRAFTS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-text-secondary hover:text-accent group transition-colors" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="font-mono-data text-label-small mt-1">PLAN</span>
+</a>
+<a class="flex flex-col items-center justify-center text-text-secondary hover:text-accent group transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-mono-data text-label-small mt-1">SETTINGS</span>
+</a>
+</nav>
+<script>
+        document.querySelectorAll('article').forEach(item => {
+            item.addEventListener('touchstart', () => {
+                item.style.transform = 'scale(0.99)';
+                item.style.backgroundColor = '#131313';
+            });
+            item.addEventListener('touchend', () => {
+                item.style.transform = 'scale(1)';
+                item.style.backgroundColor = '';
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#131313",
+                        "surface-bright": "#1C1B1B",
+                        "accent": "#2E5BFF",
+                        "text-primary": "#FFFFFF",
+                        "text-secondary": "#A1A1AA",
+                        "outline-variant": "#27272A", // Cohesive with surface-bright
+                        "primary-container": "#2E5BFF", // Alias for accent to preserve logic
+                        "on-primary-container": "#FFFFFF"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "8px",
+                        "lg": "8px",
+                        "xl": "8px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "8px",
+                        "sm": "16px",
+                        "md": "24px",
+                        "lg": "32px",
+                        "xl": "48px",
+                        "container-padding": "16px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "sans": ["Hanken Grotesk", "sans-serif"],
+                        "mono-data": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "label-caps": ["11px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "label-small": ["10px", {"lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-sans bg-surface text-text-primary selection:bg-accent/30 overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="bg-surface/80 backdrop-blur-md border-b border-outline-variant fixed top-0 w-full z-50 h-16 flex items-center">
+<div class="px-container-padding w-full max-w-3xl mx-auto">
+<h1 class="text-label-small font-mono-data tracking-[0.2em] text-text-secondary uppercase">PLAN</h1>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pt-24 pb-32 px-container-padding max-w-3xl mx-auto min-h-screen">
+<!-- Header Section -->
+<div class="mb-md space-y-xs">
+<h2 class="text-headline-lg">Training Calendar</h2>
+<p class="text-body-sm text-text-secondary">Archived sessions and progression mapping.</p>
+</div>
+<!-- Layout Container -->
+<div class="space-y-sm">
+<!-- Calendar Overview -->
+<div class="bg-surface-bright border border-outline-variant p-sm rounded-lg">
+<div class="flex items-center justify-between mb-sm">
+<span class="text-label-caps text-text-secondary uppercase">JULY 2024</span>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-[18px] cursor-pointer text-text-secondary hover:text-accent transition-colors">chevron_left</span>
+<span class="material-symbols-outlined text-[18px] cursor-pointer text-text-secondary hover:text-accent transition-colors">chevron_right</span>
+</div>
+</div>
+<!-- Heatmap Calendar -->
+<div class="grid grid-cols-7 gap-1 text-center">
+<div class="text-label-small text-text-secondary py-1">M</div>
+<div class="text-label-small text-text-secondary py-1">T</div>
+<div class="text-label-small text-text-secondary py-1">W</div>
+<div class="text-label-small text-text-secondary py-1">T</div>
+<div class="text-label-small text-text-secondary py-1">F</div>
+<div class="text-label-small text-text-secondary py-1">S</div>
+<div class="text-label-small text-text-secondary py-1">S</div>
+<div class="h-9"></div><div class="h-9"></div><div class="h-9"></div>
+<div class="h-9 flex items-center justify-center font-mono-data text-text-secondary/30 text-body-sm">01</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-body-sm bg-accent/10 border border-accent/20 rounded-lg text-accent font-bold">02</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-text-secondary/30 text-body-sm">03</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-text-secondary/30 text-body-sm">04</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-body-sm bg-accent/20 border border-accent/30 rounded-lg text-accent font-bold">05</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-text-secondary/30 text-body-sm">06</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-text-secondary/30 text-body-sm">07</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-body-sm bg-accent/10 border border-accent/20 rounded-lg text-accent font-bold">08</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-text-secondary/30 text-body-sm">09</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-body-sm text-text-secondary/30">10</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-text-secondary/30 text-body-sm">11</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-body-sm bg-accent/40 border border-accent/50 rounded-lg text-accent font-bold">12</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-text-secondary/30 text-body-sm">13</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-text-secondary/30 text-body-sm">14</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-body-sm bg-accent/10 border border-accent/20 rounded-lg text-accent font-bold">15</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-text-secondary/30 text-body-sm">16</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-text-secondary/30 text-body-sm">17</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-body-sm bg-accent/20 border border-accent/30 rounded-lg text-accent font-bold">18</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-body-sm bg-accent/60 border border-accent/70 rounded-lg text-white font-bold">19</div>
+<div class="h-9 flex items-center justify-center font-mono-data text-body-sm bg-accent border border-accent rounded-lg text-white font-bold">20</div>
+</div>
+</div>
+<!-- Monthly Metrics Block -->
+<div class="bg-surface-bright border border-outline-variant p-sm rounded-lg space-y-sm">
+<span class="text-label-caps text-text-secondary uppercase block">Monthly Metrics</span>
+<div class="space-y-xs">
+<div class="flex justify-between items-center bg-surface/50 px-sm py-xs rounded-lg">
+<span class="text-body-sm text-text-secondary">Sessions Completed</span>
+<span class="font-mono-data text-headline-md font-bold text-accent">14</span>
+</div>
+<div class="flex justify-between items-center bg-surface/50 px-sm py-xs rounded-lg">
+<span class="text-body-sm text-text-secondary">Total Volume</span>
+<span class="font-mono-data text-headline-md font-bold text-accent">64,795 <span class="text-label-small font-normal opacity-60">kg</span></span>
+</div>
+<div class="flex justify-between items-center bg-surface/50 px-sm py-xs rounded-lg">
+<span class="text-body-sm text-text-secondary">Focus Area</span>
+<span class="text-label-caps text-text-primary">POSTERIOR CHAIN</span>
+</div>
+</div>
+</div>
+<!-- Session Logs -->
+<div class="space-y-xs">
+<!-- Entry 1 -->
+<article class="group cursor-pointer border border-outline-variant bg-surface-bright p-sm rounded-lg transition-all active:scale-[0.98]">
+<div class="flex justify-between items-start mb-sm">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-mono-data text-accent text-label-small font-bold">JULY 20, 2024</span>
+<span class="px-1.5 py-0.5 bg-surface text-label-small text-text-secondary rounded border border-outline-variant">16:45 PM</span>
+</div>
+<h3 class="text-headline-md text-text-primary group-hover:text-accent transition-colors">Push Day A</h3>
+</div>
+<span class="material-symbols-outlined text-text-secondary/40 group-hover:text-accent transition-colors mt-1">arrow_forward_ios</span>
+</div>
+<div class="flex items-center gap-md mb-sm py-xs border-y border-outline-variant/30">
+<div class="flex flex-col">
+<span class="text-label-small text-text-secondary uppercase">Volume</span>
+<span class="font-mono-data text-accent text-body-lg font-bold">12,500 lbs</span>
+</div>
+<div class="flex flex-col">
+<span class="text-label-small text-text-secondary uppercase">Duration</span>
+<span class="font-mono-data text-text-primary text-body-lg font-bold">74m</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-xs">
+<span class="text-label-small bg-surface px-xs py-1 text-text-secondary uppercase rounded border border-outline-variant">Bench Press</span>
+<span class="text-label-small bg-surface px-xs py-1 text-text-secondary uppercase rounded border border-outline-variant">Overhead Press</span>
+<span class="text-label-small bg-surface px-xs py-1 text-text-secondary uppercase rounded border border-outline-variant">Tricep Dips</span>
+</div>
+</article>
+<!-- Entry 2 -->
+<article class="group cursor-pointer border border-outline-variant bg-surface-bright p-sm rounded-lg transition-all active:scale-[0.98]">
+<div class="flex justify-between items-start mb-sm">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-mono-data text-accent text-label-small font-bold">JULY 18, 2024</span>
+<span class="px-1.5 py-0.5 bg-surface text-label-small text-text-secondary rounded border border-outline-variant">07:20 AM</span>
+</div>
+<h3 class="text-headline-md text-text-primary group-hover:text-accent transition-colors">Pull Day B (Hypertrophy)</h3>
+</div>
+<span class="material-symbols-outlined text-text-secondary/40 group-hover:text-accent transition-colors mt-1">arrow_forward_ios</span>
+</div>
+<div class="flex items-center gap-md mb-sm py-xs border-y border-outline-variant/30">
+<div class="flex flex-col">
+<span class="text-label-small text-text-secondary uppercase">Volume</span>
+<span class="font-mono-data text-accent text-body-lg font-bold">10,200 lbs</span>
+</div>
+<div class="flex flex-col">
+<span class="text-label-small text-text-secondary uppercase">Duration</span>
+<span class="font-mono-data text-text-primary text-body-lg font-bold">62m</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-xs">
+<span class="text-label-small bg-surface px-xs py-1 text-text-secondary uppercase rounded border border-outline-variant">Deadlift</span>
+<span class="text-label-small bg-surface px-xs py-1 text-text-secondary uppercase rounded border border-outline-variant">Lat Pulldowns</span>
+</div>
+</article>
+<!-- Load More -->
+<button class="w-full py-sm border border-outline-variant bg-surface-bright/50 text-text-secondary text-label-small tracking-[0.2em] hover:bg-surface-bright hover:text-accent transition-all rounded-lg flex items-center justify-center gap-2 active:scale-[0.98]">
+<span class="material-symbols-outlined text-[16px]">history</span>
+                LOAD EARLIER SESSIONS
+            </button>
+</div>
+<div class="text-center py-md opacity-40">
+<span class="text-label-small font-mono-data tracking-[0.4em] uppercase">Archive End // 2024</span>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 px-container-padding bg-surface border-t border-outline-variant">
+<a class="flex flex-col items-center justify-center text-text-secondary hover:text-accent transition-colors" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="text-label-small mt-1">INDEX</span>
+</a>
+<a class="flex flex-col items-center justify-center text-text-secondary hover:text-accent transition-colors" href="#">
+<span class="material-symbols-outlined">sticky_note_2</span>
+<span class="text-label-small mt-1">DRAFTS</span>
+</a>
+<a class="flex flex-col items-center justify-center text-accent font-bold" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span class="text-label-small mt-1">PLAN</span>
+</a>
+<a class="flex flex-col items-center justify-center text-text-secondary hover:text-accent transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-label-small mt-1">SETTINGS</span>
+</a>
+</nav>
+<!-- Atmospheric background -->
+<div class="fixed inset-0 -z-10 pointer-events-none">
+<div class="absolute top-0 right-0 w-[400px] h-[400px] bg-accent/5 blur-[120px]"></div>
+</div>
+<script>
+    // Tactical interaction for calendar cells
+    document.querySelectorAll('.font-mono-data').forEach(day => {
+        day.addEventListener('click', function() {
+            if(this.textContent.trim().length > 0 && !this.classList.contains('text-text-secondary/30')) {
+                document.querySelectorAll('.font-mono-data').forEach(d => {
+                    if (!d.classList.contains('bg-accent')) {
+                        d.classList.remove('ring-1', 'ring-accent');
+                    }
+                });
+                if (!this.classList.contains('bg-accent')) {
+                    this.classList.add('ring-1', 'ring-accent');
+                }
+            }
+        });
+    });
+</script>
+</body></html>
