@@ -34,9 +34,13 @@ class PlanProvider extends ChangeNotifier {
   Future<void> init() async {
     _isLoading = true;
     notifyListeners();
-
+  
+    try{
+      
     await _notificationService.init();
     await _notificationService.requestPermissions();
+
+    }catch (e){print("Ignored notification error: $e");}
 
     await Future.wait([
       _loadWeeklySchedule(),

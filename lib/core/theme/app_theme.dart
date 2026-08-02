@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 abstract final class AppColors {
   static const Color background = Color(0xFF131313);
@@ -32,49 +31,52 @@ abstract final class AppRadii {
 }
 
 abstract final class AppTextStyles {
-  static final TextStyle headlineLg = GoogleFonts.hankenGrotesk(
+  static final TextStyle headlineLg = TextStyle(
     fontSize: 24,
     fontWeight: FontWeight.w700,
     height: 32 / 24,
     color: AppColors.textPrimary,
   );
-  static final TextStyle headlineMd = GoogleFonts.hankenGrotesk(
+  static final TextStyle headlineMd = TextStyle(
     fontSize: 20,
     fontWeight: FontWeight.w600,
     height: 28 / 20,
     color: AppColors.textPrimary,
   );
-  static final TextStyle bodyLg = GoogleFonts.hankenGrotesk(
+  static final TextStyle bodyLg = TextStyle(
     fontSize: 16,
     fontWeight: FontWeight.w400,
     height: 24 / 16,
     color: AppColors.textPrimary,
   );
-  static final TextStyle bodySm = GoogleFonts.hankenGrotesk(
+  static final TextStyle bodySm = TextStyle(
     fontSize: 14,
     fontWeight: FontWeight.w400,
     height: 20 / 14,
     color: AppColors.textSecondary,
   );
-  static final TextStyle labelCaps = GoogleFonts.jetBrainsMono(
+  static final TextStyle labelCaps = TextStyle(
     fontSize: 11,
     fontWeight: FontWeight.w600,
     height: 16 / 11,
     letterSpacing: 11 * 0.1, // 0.1em
     color: AppColors.textSecondary,
+    fontFamily: 'monospace',
   );
-  static final TextStyle monoData = GoogleFonts.jetBrainsMono(
+  static final TextStyle monoData = TextStyle(
     fontSize: 14,
     fontWeight: FontWeight.w400,
     height: 20 / 14,
     color: AppColors.textPrimary,
+    fontFamily: 'monospace',
   );
-  static final TextStyle labelSmall = GoogleFonts.jetBrainsMono(
+  static final TextStyle labelSmall = TextStyle(
     fontSize: 10,
     fontWeight: FontWeight.w500,
     height: 14 / 10,
     letterSpacing: 10 * 0.05, // 0.05em
     color: AppColors.textSecondary,
+    fontFamily: 'monospace',
   );
 }
 
@@ -89,7 +91,6 @@ class AppTheme {
           secondary: AppColors.accent,
         ),
         useMaterial3: true,
-        fontFamily: GoogleFonts.hankenGrotesk().fontFamily,
         splashFactory: InkRipple.splashFactory,
       );
 }
